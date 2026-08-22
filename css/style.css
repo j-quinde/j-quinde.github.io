@@ -152,7 +152,7 @@
  /*FIN ABOUT ME*/
 
  /*SKILLS*/
- .skillsContainer {
+ /*.skillsContainer {
      width: 50%;
      display: flex;
      flex-wrap: wrap;
@@ -160,27 +160,54 @@
      margin-right: auto;
  }
 
+ .skillsContainer label{
+    color: #333333;
+    font-size: 16px;
+    font-weight: bold;
+ }*/
+
+ .div-skills {
+    display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Alinea el texto y los iconos a la izquierda del bloque */
+  
+  /* NUEVAS PROPIEDADES PARA CONTROLAR EL SECTOR */
+  max-width: 50%;        /* Define el ancho máximo que deseas para este sector */
+  width: 100%;             /* Se adapta a pantallas pequeñas sin salirse */
+  margin: 0 auto; 
+ }
+ .div-skills label {
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+ }
+
  .icons-all-skills {
      display: inline-flex;
      flex-wrap: wrap;
-     gap: 100px;
-     justify-content: center;
-     align-items: center;
+     gap: 10px;
+     /*justify-content: center;
+     align-items: center;*/
  }
 
  .skill-icon {
      justify-content: center;
  }
 
- .skill-icon:hover {
+ .skill-icon img{
+    width: 24px; 
+    height: 24px;
+ }
+
+ /*.skill-icon:hover {
      -ms-transform: scale(1.2);
-     /* IE 9 */
+        IE 9
      -webkit-transform: scale(1.2);
-     /* Safari 3-8 */
+     Safari 3-8
      transform: scale(1.2);
      transition: transform .3s;
      text-shadow: 1px 1px 2px black, 0 0 25px blue;
- }
+ }*/
 
  .font-skill {
      font-weight: 600;
