@@ -283,6 +283,10 @@ input[type=radio] {
     margin-right: auto;
 }
 
+.swiper-pagination {
+    color: #fff !important;
+}
+
 .item-carousel {
     height: auto;
     min-height: 20rem;
